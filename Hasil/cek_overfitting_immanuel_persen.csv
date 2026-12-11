@@ -1,0 +1,8 @@
+model klasifikasi,skenario,jumlah k,F1 latih,F1 uji,Gap (poin persentase),overfitting
+XGBoost,Tanpa cluster,0,50.45,39.67,10.78,Ya
+XGBoost,Hybrid,4,50.48,40.39,10.09,Ya
+HistGradientBoosting,Tanpa cluster,0,60.03,40.83,19.2,Ya
+HistGradientBoosting,Hybrid,5,49.57,40.76,8.81,Tidak
+CatBoost,Tanpa cluster,0,44.3,36.19,8.11,Tidak
+CatBoost,Hybrid,5,45.6,34.6,11.0,Ya
+Dummy,Baseline mayoritas,0,20.13,20.14,-0.01,Tidak

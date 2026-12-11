@@ -1,0 +1,6 @@
+Skenario,Hasil yang diharapkan,Hasil,Status
+Input normal,Sama dengan prediksi di notebook,"100% sama (887/887 data uji); contoh 1 orang: aplikasi Obesitas, notebook Obesitas",Sesuai
+Input ekstrem,Tidak error,"Tidak error; prediksi Obesitas (68%), segmen 5; 1 peringatan (energi tidak wajar, dll.)",Sesuai
+Input kosong (form),Muncul pesan peringatan,5 peringatan isian kosong; tetap diprediksi Obesitas (48%),Sesuai
+Salah format CSV: kolom kurang,Muncul pesan peringatan,"Pesan error: Kolom berikut tidak ada di file: olahraga_berat, olahraga_sedang. Gunakan template CSV.",Sesuai
+Salah format CSV: teks & bukan 0/1,Muncul pesan peringatan,3 peringatan; 3 baris tetap diprediksi,Sesuai

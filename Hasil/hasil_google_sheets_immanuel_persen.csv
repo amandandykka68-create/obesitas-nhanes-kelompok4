@@ -1,0 +1,8 @@
+nama,fitur K-Means,jumlah k,model klasifikasi,skenario,akurasi,presisi,recall,F1,recall obesitas,CV akurasi,CV F1 macro,F1 latih,gap F1 latih-uji,overfitting,target 80%,target F1 80%
+Immanuel - 682024004,-,0,XGBoost,Tanpa cluster,46.56,43.29,40.96,39.67,75.0,46.56,40.18,50.45,10.78,Ya,Belum tercapai,Belum tercapai
+Immanuel - 682024004,kalori; persen_energi_gula; persen_energi_lemak; persen_energi_karbo; serat; air_putih; makan_luar_rumah_mgg; fastfood_mgg; makanan_siapsaji_bln; makanan_beku_bln; pakai_suplemen; jumlah_suplemen,4,XGBoost,Hybrid,47.35,44.96,41.66,40.39,76.04,47.29,40.91,50.48,10.09,Ya,Belum tercapai,Belum tercapai
+Immanuel - 682024004,-,0,HistGradientBoosting,Tanpa cluster,47.01,44.78,41.74,40.83,73.96,45.29,39.21,60.03,19.2,Ya,Belum tercapai,Belum tercapai
+Immanuel - 682024004,kalori; persen_energi_gula; persen_energi_lemak; persen_energi_karbo; serat; air_putih; makan_luar_rumah_mgg; fastfood_mgg; makanan_siapsaji_bln; makanan_beku_bln; pakai_suplemen; jumlah_suplemen,5,HistGradientBoosting,Hybrid,47.69,45.0,42.0,40.76,76.04,46.84,39.97,49.57,8.81,Tidak,Belum tercapai,Belum tercapai
+Immanuel - 682024004,-,0,CatBoost,Tanpa cluster,47.46,47.25,39.94,36.19,85.42,46.76,35.66,44.3,8.11,Tidak,Belum tercapai,Belum tercapai
+Immanuel - 682024004,kalori; persen_energi_gula; persen_energi_lemak; persen_energi_karbo; serat; air_putih; makan_luar_rumah_mgg; fastfood_mgg; makanan_siapsaji_bln; makanan_beku_bln; pakai_suplemen; jumlah_suplemen,5,CatBoost,Hybrid,46.45,44.88,38.93,34.6,82.29,46.36,35.32,45.6,11.0,Ya,Belum tercapai,Belum tercapai
+Immanuel - 682024004,-,0,Dummy,Baseline mayoritas,43.29,14.43,33.33,20.14,100.0,,,20.13,-0.01,Tidak,Belum tercapai,Belum tercapai
